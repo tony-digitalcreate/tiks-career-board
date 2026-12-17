@@ -27,7 +27,7 @@
         "Project Management"
       ],
       "firstSeen": "2026-11-18T09:27:18.710Z",
-      "lastSeen": "2026-12-17T01:58:07.854Z",
+      "lastSeen": "2026-12-17T08:02:46.994Z",
       "isNew": true
     },
     "108-6b03a676ae94d24e680eb157": {
@@ -57,7 +57,7 @@
         "Environment & Climate"
       ],
       "firstSeen": "2026-11-24T16:41:28.602Z",
-      "lastSeen": "2026-12-17T01:58:07.854Z",
+      "lastSeen": "2026-12-17T08:02:46.994Z",
       "isNew": true
     },
     "108-6b0d36dec7c2821782088a22": {
@@ -87,7 +87,7 @@
         "Environment & Climate"
       ],
       "firstSeen": "2026-12-04T18:32:34.118Z",
-      "lastSeen": "2026-12-17T01:58:07.854Z",
+      "lastSeen": "2026-12-17T08:02:46.994Z",
       "isNew": true
     },
     "108-6b17632629aefde3a0cb8b44": {
@@ -102,7 +102,7 @@
         "Project Management"
       ],
       "firstSeen": "2026-12-08T05:53:35.870Z",
-      "lastSeen": "2026-12-17T01:58:07.854Z",
+      "lastSeen": "2026-12-17T08:02:46.994Z",
       "isNew": true
     },
     "108-6b1a035829aefde3a0512d85": {
@@ -117,7 +117,7 @@
         "Environment & Climate"
       ],
       "firstSeen": "2026-12-10T10:03:50.030Z",
-      "lastSeen": "2026-12-17T01:58:07.854Z",
+      "lastSeen": "2026-12-17T08:02:46.994Z",
       "isNew": true
     },
     "108-6b1a036e29aefde3a0513bf4": {
@@ -132,7 +132,7 @@
         "Environment & Climate"
       ],
       "firstSeen": "2026-12-10T10:03:50.030Z",
-      "lastSeen": "2026-12-17T01:58:07.854Z",
+      "lastSeen": "2026-12-17T08:02:46.994Z",
       "isNew": true
     },
     "108-6b1a12b129aefde3a0567d6f": {
@@ -147,7 +147,7 @@
         "Consultant / NGO"
       ],
       "firstSeen": "2026-12-10T10:03:50.030Z",
-      "lastSeen": "2026-12-17T01:58:07.854Z",
+      "lastSeen": "2026-12-17T08:02:46.994Z",
       "isNew": true
     },
     "108-6b1b9f3829aefde3a0ab79c2": {
@@ -162,7 +162,7 @@
         "Project Management"
       ],
       "firstSeen": "2026-12-12T02:57:21.855Z",
-      "lastSeen": "2026-12-17T01:58:07.854Z",
+      "lastSeen": "2026-12-17T08:02:46.994Z",
       "isNew": true
     },
     "108-6b1f76ca29aefde3a02d36e2": {
@@ -177,7 +177,22 @@
         "Project Management"
       ],
       "firstSeen": "2026-12-14T16:34:26.792Z",
-      "lastSeen": "2026-12-17T01:58:07.854Z",
+      "lastSeen": "2026-12-17T08:02:46.994Z",
+      "isNew": true
+    },
+    "108-6b234400e1582401e49e48e0": {
+      "id": "108-6b234400e1582401e49e48e0",
+      "source": "108.jobs",
+      "title": "Climate and Environment Intern",
+      "org": "MAG Lao PDR",
+      "location": "Vientiane Capital",
+      "url": "https://108.jobs/job_detail/6b234400e1582401e49e48e0",
+      "closingDate": "2027-01-01T16:59:59.000Z",
+      "categories": [
+        "Environment & Climate"
+      ],
+      "firstSeen": "2026-12-17T08:02:46.994Z",
+      "lastSeen": "2026-12-17T08:02:46.994Z",
       "isNew": true
     }
   },
