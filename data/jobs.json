@@ -1,20 +1,5 @@
 {
   "jobs": {
-    "108-6af5295f91ddb0a532ad3601": {
-      "id": "108-6af5295f91ddb0a532ad3601",
-      "source": "108.jobs",
-      "title": "ERP Project Manager (Odoo)",
-      "org": "TOYOTA  LAOTHANI",
-      "location": "Vientiane Capital",
-      "url": "https://108.jobs/job_detail/6af5295f91ddb0a532ad3601",
-      "closingDate": "2026-12-12T16:59:59.000Z",
-      "categories": [
-        "Project Management"
-      ],
-      "firstSeen": "2026-11-12T08:56:43.600Z",
-      "lastSeen": "2026-12-12T02:57:21.855Z",
-      "isNew": true
-    },
     "108-6afd55caae94d24e680f9830": {
       "id": "108-6afd55caae94d24e680f9830",
       "source": "108.jobs",
@@ -57,7 +42,7 @@
         "Environment & Climate"
       ],
       "firstSeen": "2026-11-24T16:41:28.602Z",
-      "lastSeen": "2026-12-19T15:15:28.188Z",
+      "lastSeen": "2026-12-19T20:41:40.160Z",
       "isNew": true
     },
     "108-6b127ce8962d82f6b899f360": {
@@ -87,7 +72,7 @@
         "Project Management"
       ],
       "firstSeen": "2026-12-08T05:53:35.870Z",
-      "lastSeen": "2026-12-19T15:15:28.188Z",
+      "lastSeen": "2026-12-19T20:41:40.160Z",
       "isNew": true
     },
     "108-6b1a035829aefde3a0512d85": {
@@ -102,7 +87,7 @@
         "Environment & Climate"
       ],
       "firstSeen": "2026-12-10T10:03:50.030Z",
-      "lastSeen": "2026-12-19T15:15:28.188Z",
+      "lastSeen": "2026-12-19T20:41:40.160Z",
       "isNew": true
     },
     "108-6b1a036e29aefde3a0513bf4": {
@@ -117,7 +102,7 @@
         "Environment & Climate"
       ],
       "firstSeen": "2026-12-10T10:03:50.030Z",
-      "lastSeen": "2026-12-19T15:15:28.188Z",
+      "lastSeen": "2026-12-19T20:41:40.160Z",
       "isNew": true
     },
     "108-6b1a12b129aefde3a0567d6f": {
@@ -132,7 +117,7 @@
         "Consultant / NGO"
       ],
       "firstSeen": "2026-12-10T10:03:50.030Z",
-      "lastSeen": "2026-12-19T15:15:28.188Z",
+      "lastSeen": "2026-12-19T20:41:40.160Z",
       "isNew": true
     },
     "108-6b1b9f3829aefde3a0ab79c2": {
@@ -147,7 +132,7 @@
         "Project Management"
       ],
       "firstSeen": "2026-12-12T02:57:21.855Z",
-      "lastSeen": "2026-12-19T15:15:28.188Z",
+      "lastSeen": "2026-12-19T20:41:40.160Z",
       "isNew": true
     },
     "108-6b1f76ca29aefde3a02d36e2": {
@@ -162,7 +147,7 @@
         "Project Management"
       ],
       "firstSeen": "2026-12-14T16:34:26.792Z",
-      "lastSeen": "2026-12-19T15:15:28.188Z",
+      "lastSeen": "2026-12-19T20:41:40.160Z",
       "isNew": true
     },
     "108-6b234400e1582401e49e48e0": {
@@ -177,7 +162,7 @@
         "Environment & Climate"
       ],
       "firstSeen": "2026-12-17T08:02:46.994Z",
-      "lastSeen": "2026-12-19T15:15:28.188Z",
+      "lastSeen": "2026-12-19T20:41:40.160Z",
       "isNew": true
     }
   },
