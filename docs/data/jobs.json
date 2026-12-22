@@ -42,7 +42,7 @@
         "Environment & Climate"
       ],
       "firstSeen": "2026-11-24T16:41:28.602Z",
-      "lastSeen": "2026-12-22T02:56:50.337Z",
+      "lastSeen": "2026-12-22T13:10:14.675Z",
       "isNew": true
     },
     "108-6b127ce8962d82f6b899f360": {
@@ -72,7 +72,7 @@
         "Project Management"
       ],
       "firstSeen": "2026-12-08T05:53:35.870Z",
-      "lastSeen": "2026-12-22T02:56:50.337Z",
+      "lastSeen": "2026-12-22T13:10:14.675Z",
       "isNew": true
     },
     "108-6b1a035829aefde3a0512d85": {
@@ -87,7 +87,7 @@
         "Environment & Climate"
       ],
       "firstSeen": "2026-12-10T10:03:50.030Z",
-      "lastSeen": "2026-12-22T02:56:50.337Z",
+      "lastSeen": "2026-12-22T13:10:14.675Z",
       "isNew": true
     },
     "108-6b1a036e29aefde3a0513bf4": {
@@ -102,7 +102,7 @@
         "Environment & Climate"
       ],
       "firstSeen": "2026-12-10T10:03:50.030Z",
-      "lastSeen": "2026-12-22T02:56:50.337Z",
+      "lastSeen": "2026-12-22T13:10:14.675Z",
       "isNew": true
     },
     "108-6b1a12b129aefde3a0567d6f": {
@@ -132,7 +132,7 @@
         "Project Management"
       ],
       "firstSeen": "2026-12-12T02:57:21.855Z",
-      "lastSeen": "2026-12-22T02:56:50.337Z",
+      "lastSeen": "2026-12-22T13:10:14.675Z",
       "isNew": true
     },
     "108-6b1f76ca29aefde3a02d36e2": {
@@ -147,7 +147,7 @@
         "Project Management"
       ],
       "firstSeen": "2026-12-14T16:34:26.792Z",
-      "lastSeen": "2026-12-22T02:56:50.337Z",
+      "lastSeen": "2026-12-22T13:10:14.675Z",
       "isNew": true
     },
     "108-6b234400e1582401e49e48e0": {
@@ -162,7 +162,7 @@
         "Environment & Climate"
       ],
       "firstSeen": "2026-12-17T08:02:46.994Z",
-      "lastSeen": "2026-12-22T02:56:50.337Z",
+      "lastSeen": "2026-12-22T13:10:14.675Z",
       "isNew": true
     },
     "108-6b29223ab3ca20a7a1288aea": {
@@ -177,7 +177,22 @@
         "Project Management"
       ],
       "firstSeen": "2026-12-21T19:36:30.056Z",
-      "lastSeen": "2026-12-22T02:56:50.337Z",
+      "lastSeen": "2026-12-22T13:10:14.675Z",
+      "isNew": true
+    },
+    "108-6b2a02d9b3ca20a7a14d2a9e": {
+      "id": "108-6b2a02d9b3ca20a7a14d2a9e",
+      "source": "108.jobs",
+      "title": "Project Assistant",
+      "org": "International Organization for Migration (IOM) ",
+      "location": "Vientiane Capital",
+      "url": "https://108.jobs/job_detail/6b2a02d9b3ca20a7a14d2a9e",
+      "closingDate": "2027-01-05T16:59:59.000Z",
+      "categories": [
+        "Project Management"
+      ],
+      "firstSeen": "2026-12-22T13:10:14.675Z",
+      "lastSeen": "2026-12-22T13:10:14.675Z",
       "isNew": true
     }
   },
