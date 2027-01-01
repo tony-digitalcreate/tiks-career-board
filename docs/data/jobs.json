@@ -1,35 +1,5 @@
 {
   "jobs": {
-    "108-6b1a035829aefde3a0512d85": {
-      "id": "108-6b1a035829aefde3a0512d85",
-      "source": "108.jobs",
-      "title": "Junior Environmental & Social Technical Officer",
-      "org": "ESL Company Limited (ESL)",
-      "location": "Vientiane Capital",
-      "url": "https://108.jobs/job_detail/6b1a035829aefde3a0512d85",
-      "closingDate": "2026-12-25T16:59:59.000Z",
-      "categories": [
-        "Environment & Climate"
-      ],
-      "firstSeen": "2026-12-10T10:03:50.030Z",
-      "lastSeen": "2026-12-25T16:56:24.838Z",
-      "isNew": true
-    },
-    "108-6b1a036e29aefde3a0513bf4": {
-      "id": "108-6b1a036e29aefde3a0513bf4",
-      "source": "108.jobs",
-      "title": "Environmental & Social Interns",
-      "org": "ESL Company Limited (ESL)",
-      "location": "Vientiane Capital",
-      "url": "https://108.jobs/job_detail/6b1a036e29aefde3a0513bf4",
-      "closingDate": "2026-12-25T16:59:59.000Z",
-      "categories": [
-        "Environment & Climate"
-      ],
-      "firstSeen": "2026-12-10T10:03:50.030Z",
-      "lastSeen": "2026-12-25T16:56:24.838Z",
-      "isNew": true
-    },
     "108-6b1b9f3829aefde3a0ab79c2": {
       "id": "108-6b1b9f3829aefde3a0ab79c2",
       "source": "108.jobs",
@@ -87,7 +57,7 @@
         "Project Management"
       ],
       "firstSeen": "2026-12-21T19:36:30.056Z",
-      "lastSeen": "2027-01-01T08:59:54.455Z",
+      "lastSeen": "2027-01-01T17:49:04.730Z",
       "isNew": true
     },
     "108-6b2a02d9b3ca20a7a14d2a9e": {
@@ -102,7 +72,7 @@
         "Project Management"
       ],
       "firstSeen": "2026-12-22T13:10:14.675Z",
-      "lastSeen": "2027-01-01T08:59:54.455Z",
+      "lastSeen": "2027-01-01T17:49:04.730Z",
       "isNew": true
     },
     "108-6b2a2a18b3ca20a7a157d839": {
@@ -117,7 +87,7 @@
         "Project Management"
       ],
       "firstSeen": "2026-12-22T20:05:00.450Z",
-      "lastSeen": "2027-01-01T08:59:54.455Z",
+      "lastSeen": "2027-01-01T17:49:04.730Z",
       "isNew": true
     },
     "108-6b2b68a1b3ca20a7a18c4772": {
@@ -132,7 +102,7 @@
         "Project Management"
       ],
       "firstSeen": "2026-12-23T08:00:08.453Z",
-      "lastSeen": "2027-01-01T08:59:54.455Z",
+      "lastSeen": "2027-01-01T17:49:04.730Z",
       "isNew": true
     },
     "108-6b2b7c5bb3ca20a7a1916fdc": {
@@ -147,7 +117,7 @@
         "Project Management"
       ],
       "firstSeen": "2026-12-23T08:00:08.453Z",
-      "lastSeen": "2027-01-01T08:59:54.455Z",
+      "lastSeen": "2027-01-01T17:49:04.730Z",
       "isNew": true
     },
     "108-6b2b7b34b3ca20a7a19141f9": {
@@ -163,7 +133,7 @@
         "Environment & Climate"
       ],
       "firstSeen": "2026-12-23T08:00:08.453Z",
-      "lastSeen": "2027-01-01T08:59:54.455Z",
+      "lastSeen": "2027-01-01T17:49:04.730Z",
       "isNew": true
     },
     "108-6b2a3a22b3ca20a7a15bd018": {
@@ -178,7 +148,7 @@
         "Project Management"
       ],
       "firstSeen": "2026-12-24T08:00:21.898Z",
-      "lastSeen": "2027-01-01T08:59:54.455Z",
+      "lastSeen": "2027-01-01T17:49:04.730Z",
       "isNew": true
     },
     "108-6b2c8bb2b3ca20a7a1b7d6ef": {
@@ -194,7 +164,7 @@
         "Consultant / NGO"
       ],
       "firstSeen": "2026-12-24T08:00:21.898Z",
-      "lastSeen": "2027-01-01T08:59:54.455Z",
+      "lastSeen": "2027-01-01T17:49:04.730Z",
       "isNew": true
     }
   },
